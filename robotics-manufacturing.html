@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Robotics &amp; Manufacturing — Simulation That Behaves Like the Real Thing | Netropy AI</title>
+    <meta name="theme-color" content="#06080C">
+    <link rel="icon" type="image/svg+xml" href="resources/logo/favicon.svg?v=4">
+    <link rel="icon" type="image/png" sizes="32x32" href="resources/logo/favicon.png?v=4">
+    <link rel="apple-touch-icon" href="resources/logo/favicon.png?v=4">
+    <meta name="description" content="Netropy fits physical properties from video, makes 3D models simulation-ready, simulates sensors on a physical model of the scene, and writes solvers for processes that are hard to observe.">
+    <meta name="author" content="Netropy AI">
+    <link rel="canonical" href="https://netropy.ai/robotics-manufacturing.html">
+    <meta property="og:title" content="Robotics &amp; Manufacturing — Simulation That Behaves Like the Real Thing | Netropy AI">
+    <meta property="og:description" content="Physics fitted from video, simulation-ready assets, sensor simulation and custom solvers.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://netropy.ai/robotics-manufacturing.html">
+    <meta property="og:image" content="https://netropy.ai/resources/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Robotics &amp; Manufacturing — Simulation That Behaves Like the Real Thing | Netropy AI">
+    <meta name="twitter:description" content="Simulation that behaves like the real thing.">
+    <meta name="twitter:image" content="https://netropy.ai/resources/og-image.png">
+
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"WebPage","name":"Robotics & Manufacturing — Netropy AI","url":"https://netropy.ai/robotics-manufacturing.html",
+     "description":"Physical behavior fitted from video, simulation-ready assets, LiDAR simulation and custom process solvers.","publisher":{"@type":"Organization","name":"Netropy AI"}}
+    </script>
+
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-BSKWS4GTQJ"></script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-BSKWS4GTQJ');</script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="netropy.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<div class="gridfield" aria-hidden="true"></div>
+
+<!-- ================= HEADER ================= -->
+<header id="hdr" class="hdr">
+  <div class="wrap hdr-in">
+    <a href="index.html" class="brand" aria-label="Netropy home">
+      <img src="resources/logo/netropy-logo.svg" alt="Netropy" class="brand-logo logo-on-dark">
+      <img src="resources/logo/netropy-logo-light.svg" alt="Netropy" class="brand-logo logo-on-light">
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="index.html#technology">Technology</a>
+      <div class="nav-item">
+        <a href="index.html#solutions" class="nav-parent" aria-haspopup="true">Solutions</a>
+        <div class="nav-menu">
+          <a href="automotive.html">Automotive</a>
+          <a href="genixscenario.html" class="sub">GenixScenario</a>
+          <a href="genixsim.html" class="sub">GenixSim</a>
+          <a href="robotics-manufacturing.html">Robotics &amp; Manufacturing</a>
+        </div>
+      </div>
+      <a href="index.html#company">The Team</a>
+      <a href="careers.html">Careers</a>
+    </nav>
+    <div class="hdr-cta">
+      <a href="https://form.typeform.com/to/G3sSMNJ0" target="_blank" rel="noopener" class="btn btn-sm">Talk to us</a>
+      <button id="burger" class="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </div>
+  <div id="mobnav" class="mobnav" hidden>
+    <a href="index.html#technology">Technology</a>
+    <a href="index.html#solutions">Solutions</a>
+    <a href="automotive.html" class="sub">Automotive</a>
+    <a href="genixscenario.html" class="sub sub2">GenixScenario</a>
+    <a href="genixsim.html" class="sub sub2">GenixSim</a>
+    <a href="robotics-manufacturing.html" class="sub">Robotics &amp; Manufacturing</a>
+    <a href="index.html#company">The Team</a>
+    <a href="careers.html">Careers</a>
+    <a href="https://form.typeform.com/to/G3sSMNJ0" target="_blank" rel="noopener" class="btn">Talk to us</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero sub wide">
+  <video class="hero-video" autoplay preload="metadata" loop muted playsinline poster="resources/physical/slider-fitted.jpg">
+    <source src="resources/physical/slider-fitted.mp4" type="video/mp4">
+  </video>
+  <div class="hero-veil" aria-hidden="true"></div>
+  <div class="wrap hero-in">
+    <div class="hud" data-reveal>
+      <span class="hud-c tl"></span><span class="hud-c tr"></span><span class="hud-c bl"></span><span class="hud-c br"></span>
+      <p class="eyebrow"><span class="dot"></span>SOLUTIONS &nbsp;/&nbsp; ROBOTICS &amp; MANUFACTURING</p>
+      <h1 class="hero-h1">Simulation that behaves<br>like the real thing.</h1>
+      <p class="hero-sub">We fit physics from video, make assets simulation-ready, simulate the sensors that see them, and write solvers for processes that are hard to observe.</p>
+      <div class="hero-actions"><a href="#video-to-physics" class="btn btn-ghost">Robotics <i data-i="arrow"></i></a><a href="#manufacturing" class="btn btn-ghost">Manufacturing <i data-i="arrow"></i></a></div>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEO TO PHYSICS -->
+<section id="video-to-physics" class="tech">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <p class="mono-label">Robotics · Video to physics</p>
+      <h2 class="sec-title">Fit how an object behaves from a video of it.</h2>
+      <p class="sec-lead">Properties such as friction, stiffness and damping, estimated from footage of the real object.</p>
+    </div>
+    <div class="pgrid">
+      <div class="feature-media" data-reveal>
+      <div class="screen cmp" style="--pos:50%">
+        <span class="hud-c tl"></span><span class="hud-c tr"></span><span class="hud-c bl"></span><span class="hud-c br"></span>
+        <video preload="none" data-lazy class="ar-16x9" loop muted playsinline id="v2p-slider" poster="resources/physical/slider-fitted.jpg">
+          <source src="resources/physical/slider-fitted.mp4" type="video/mp4">
+        </video>
+        <div class="cmp-top" aria-hidden="true">
+          <video preload="none" data-lazy class="ar-16x9" loop muted playsinline data-sync="#v2p-slider" poster="resources/physical/slider-default.jpg">
+            <source src="resources/physical/slider-default.mp4" type="video/mp4">
+          </video>
+        </div>
+        <span class="screen-tag top">SLIDING BLOCK</span>
+        <span class="cmp-label before">Before fitting</span>
+        <span class="cmp-label after">After fitting</span>
+        <span class="cmp-handle" aria-hidden="true"><i></i></span>
+        <input class="cmp-range" type="range" min="0" max="100" value="50" step="0.1" aria-label="Sliding Block: drag to compare before and after fitting">
+      </div>
+      </div>
+      <div class="feature-media" data-reveal>
+      <div class="screen cmp" style="--pos:50%">
+        <span class="hud-c tl"></span><span class="hud-c tr"></span><span class="hud-c bl"></span><span class="hud-c br"></span>
+        <video preload="none" data-lazy class="ar-16x9" loop muted playsinline id="v2p-pendulum" poster="resources/physical/pendulum-fitted.jpg">
+          <source src="resources/physical/pendulum-fitted.mp4" type="video/mp4">
+        </video>
+        <div class="cmp-top" aria-hidden="true">
+          <video preload="none" data-lazy class="ar-16x9" loop muted playsinline data-sync="#v2p-pendulum" poster="resources/physical/pendulum-default.jpg">
+            <source src="resources/physical/pendulum-default.mp4" type="video/mp4">
+          </video>
+        </div>
+        <span class="screen-tag top">PENDULUM</span>
+        <span class="cmp-label before">Before fitting</span>
+        <span class="cmp-label after">After fitting</span>
+        <span class="cmp-handle" aria-hidden="true"><i></i></span>
+        <input class="cmp-range" type="range" min="0" max="100" value="50" step="0.1" aria-label="Pendulum: drag to compare before and after fitting">
+      </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ASSETS -->
+<section id="assets" class="feature">
+  <div class="wrap feature-in">
+    <div class="feature-copy" data-reveal>
+      <p class="mono-label role">Robotics · Physical assets</p>
+      <h2 class="feature-title">Make any 3D model simulation-ready</h2>
+      <p class="feature-tagline">A 3D model is only a shell. Your simulator needs parts, mass and contact.</p>
+      <ul class="caps">
+        <li>Segmented into functional parts</li>
+        <li>Physical properties assigned: mass, materials, collision shapes</li>
+        <li>Packaged for your simulator, such as NVIDIA Isaac Sim</li>
+      </ul>
+    </div>
+    <div class="feature-media" data-reveal>
+      <div class="screen">
+        <span class="hud-c tl"></span><span class="hud-c tr"></span><span class="hud-c bl"></span><span class="hud-c br"></span>
+        <img id="assets-img" class="ar-16x9" src="resources/physical/assets-lineup.jpg" alt="Simulation-ready assets">
+        <span class="screen-tag">SIMULATION-READY ASSETS</span>
+      </div>
+      <div class="thumbs" id="assets-thumbs">
+        <button class="thumb active" data-src="resources/physical/assets-lineup.jpg" data-alt="Simulation-ready assets">Assets</button>
+        <button class="thumb" data-src="resources/physical/assets-parts.jpg" data-alt="Parts">Parts</button>
+        <button class="thumb" data-src="resources/physical/assets-colliders.jpg" data-alt="Collision shapes">Collision</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LIDAR -->
+<section id="lidar" class="feature alt">
+  <div class="wrap feature-in">
+    <div class="feature-media" data-reveal>
+      <div class="screen">
+        <span class="hud-c tl"></span><span class="hud-c tr"></span><span class="hud-c bl"></span><span class="hud-c br"></span>
+        <video preload="none" data-lazy class="ar-16x9" loop muted playsinline poster="resources/physical/assets-lidar-poster.jpg">
+          <source src="resources/physical/assets-lidar.mp4" type="video/mp4">
+        </video>
+        <span class="screen-tag">SIMULATED LIDAR</span>
+      </div>
+    </div>
+    <div class="feature-copy" data-reveal>
+      <p class="mono-label role">Robotics · Sensor simulation</p>
+      <h2 class="feature-title">Sensor simulation grounded in physics</h2>
+      <p class="feature-tagline">Cameras, LiDAR and other sensors, on the same physical scene.</p>
+      <p class="feature-body">Once the scene is modeled, we simulate what each sensor would measure in it, following the real device's scan pattern and timing.</p>
+    </div>
+  </div>
+</section>
+
+<!-- MANUFACTURING -->
+<section id="manufacturing" class="feature">
+  <div class="wrap feature-in">
+    <div class="feature-copy" data-reveal>
+      <p class="mono-label role">Manufacturing · Process physics</p>
+      <h2 class="feature-title">Model a process that is hard to observe</h2>
+      <p class="feature-tagline">Explore settings before the equipment run.</p>
+      <p class="feature-body">Some process steps are too fast and too small to watch. We write a GPU solver for the physics and fit it to the measurements that exist.</p>
+      <ul class="caps">
+        <li>Shape, pressure and velocity over time</li>
+        <li>Fitted to your experiment data</li>
+      </ul>
+    </div>
+    <div class="feature-media" data-reveal>
+      <div class="screen">
+        <span class="hud-c tl"></span><span class="hud-c tr"></span><span class="hud-c bl"></span><span class="hud-c br"></span>
+        <video preload="none" data-lazy class="ar-3x2" loop muted playsinline poster="resources/physical/process-sweep.jpg">
+          <source src="resources/physical/process-sweep.mp4" type="video/mp4">
+        </video>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <div class="wrap cta-in" data-reveal>
+    <span class="hud-c tl"></span><span class="hud-c tr"></span><span class="hud-c bl"></span><span class="hud-c br"></span>
+    <p class="mono-label sig">Start the loop</p>
+    <h2 class="cta-h2">Bring us one sample.<br>Leave with a simulation.</h2>
+    <p class="cta-sub">A drive, a 3D asset or a short video of an object is enough to start.</p>
+    <a href="https://form.typeform.com/to/G3sSMNJ0" target="_blank" rel="noopener" class="btn btn-lg">Talk to us <i data-i="arrow"></i></a>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <img src="resources/logo/netropy-logo.svg" alt="Netropy" class="brand-logo">
+      <p>Understanding and simulating the physical world.</p>
+    </div>
+    <div class="foot-col">
+      <p class="mono-label">Solutions</p>
+      <a href="automotive.html">Automotive</a><a href="robotics-manufacturing.html">Robotics &amp; Manufacturing</a>
+    </div>
+    <div class="foot-col">
+      <p class="mono-label">Company</p>
+      <a href="index.html#technology">Technology</a><a href="index.html#company">About</a><a href="careers.html">Careers</a><a href="https://form.typeform.com/to/G3sSMNJ0" target="_blank" rel="noopener">Contact</a>
+    </div>
+    <div class="foot-col">
+      <p class="mono-label">Reach us</p>
+      <a href="mailto:hello@netropy.ai">hello@netropy.ai</a>
+      <a href="https://map.naver.com/p/search/서울 강남구 선릉로 551" target="_blank" rel="noopener">551 Seolleung-ro, Gangnam-gu, Seoul</a>
+      <div class="socials">
+        <a href="https://www.linkedin.com/company/netropyai" target="_blank" rel="noopener" aria-label="LinkedIn"><i data-i="linkedin"></i></a>
+        <a href="https://www.youtube.com/@netropyai" target="_blank" rel="noopener" aria-label="YouTube"><i data-i="youtube"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="wrap foot-base">
+    <span>© <span id="yr"></span> Netropy Inc. All rights reserved.</span>
+  </div>
+</footer>
+
+<script src="netropy.js"></script>
+</body>
+</html>

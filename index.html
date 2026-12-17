@@ -3,29 +3,29 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Netropy AI — Limitless Virtual Worlds for Physical AI</title>
+    <title>Netropy AI — Understanding and Simulating the Physical World</title>
     <meta name="theme-color" content="#06080C">
     <link rel="icon" type="image/svg+xml" href="resources/logo/favicon.svg?v=4">
     <link rel="icon" type="image/png" sizes="32x32" href="resources/logo/favicon.png?v=4">
     <link rel="apple-touch-icon" href="resources/logo/favicon.png?v=4">
-    <meta name="description" content="Netropy AI turns recorded driving data into living 3D worlds for autonomous-driving validation — GenixScenario extracts scenarios, GenixRecon reconstructs dynamic 3D worlds, GenixSim runs closed-loop simulation, and GenixRetake regenerates drives with video models.">
-    <meta name="keywords" content="Netropy AI, world model, physical AI, autonomous driving validation, 3D reconstruction, Gaussian splatting, neural simulation, synthetic data, digital twin, GenixScenario, GenixCore, GenixRecon, GenixSim, GenixRetake, closed-loop simulation, video generation, E2E autonomous driving, ADAS, 네트로피">
+    <meta name="description" content="Netropy recovers geometry, motion and physical properties from real-world data and turns them into simulation, for driving, robots and manufacturing.">
+    <meta name="keywords" content="Netropy AI, physical simulation, video to physics, autonomous driving validation, scenario generation, GenixScenario, GenixSim, GenixRetake, GenixRecon, robot simulation, NVIDIA Isaac Sim, OpenUSD, LiDAR simulation, digital twin, 네트로피">
     <meta name="author" content="Netropy AI">
     <link rel="canonical" href="https://netropy.ai">
-    <meta property="og:title" content="Netropy AI — Limitless Virtual Worlds for Physical AI">
-    <meta property="og:description" content="Turn recorded driving data into living virtual worlds. 3D reconstruction, neural simulation, and closed-loop validation for autonomous systems.">
+    <meta property="og:title" content="Netropy AI — Understanding and Simulating the Physical World">
+    <meta property="og:description" content="Recover geometry, motion and physical properties from real data, and simulate them. For driving, robots and manufacturing.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://netropy.ai">
     <meta property="og:image" content="https://netropy.ai/resources/og-image.png">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Netropy AI — Limitless Virtual Worlds for Physical AI">
-    <meta name="twitter:description" content="Reconstruct recorded driving into living 3D worlds for autonomous-driving validation.">
+    <meta name="twitter:title" content="Netropy AI — Understanding and Simulating the Physical World">
+    <meta name="twitter:description" content="Real-world data in, physically accurate simulation out.">
     <meta name="twitter:image" content="https://netropy.ai/resources/og-image.png">
 
     <script type="application/ld+json">
     { "@context":"https://schema.org","@type":"Organization","name":"Netropy AI","url":"https://netropy.ai",
       "logo":"https://netropy.ai/resources/logo/netropy-logo-light.svg",
-      "description":"Netropy AI reconstructs recorded driving data into living 3D world models for autonomous-driving validation.",
+      "description":"Netropy AI recovers motion and physical behavior from video and measurements, and turns it into simulation for driving, robots and manufacturing.",
       "sameAs":["https://www.linkedin.com/company/netropyai","https://www.youtube.com/@netropyai"],
       "contactPoint":{"@type":"ContactPoint","contactType":"general inquiry","url":"https://form.typeform.com/to/G3sSMNJ0","email":"hello@netropy.ai"} }
     </script>
@@ -50,8 +50,16 @@
       <img src="resources/logo/netropy-logo-light.svg" alt="Netropy" class="brand-logo logo-on-light">
     </a>
     <nav class="nav" aria-label="Primary">
-      <a href="#system">Pipeline</a>
-      <a href="#genixscenario">Products</a>
+      <a href="#technology">Technology</a>
+      <div class="nav-item">
+        <a href="#solutions" class="nav-parent" aria-haspopup="true">Solutions</a>
+        <div class="nav-menu">
+          <a href="automotive.html">Automotive</a>
+          <a href="genixscenario.html" class="sub">GenixScenario</a>
+          <a href="genixsim.html" class="sub">GenixSim</a>
+          <a href="robotics-manufacturing.html">Robotics &amp; Manufacturing</a>
+        </div>
+      </div>
       <a href="#company">The Team</a>
       <a href="careers.html">Careers</a>
     </nav>
@@ -61,7 +69,13 @@
     </div>
   </div>
   <div id="mobnav" class="mobnav" hidden>
-    <a href="#system">Pipeline</a><a href="#genixscenario">GenixScenario</a><a href="#genixrecon">GenixRecon</a><a href="#genixsim">GenixSim</a><a href="#genixretake">GenixRetake</a><a href="#company">The Team</a>
+    <a href="#technology">Technology</a>
+    <a href="#solutions">Solutions</a>
+    <a href="automotive.html" class="sub">Automotive</a>
+    <a href="genixscenario.html" class="sub sub2">GenixScenario</a>
+    <a href="genixsim.html" class="sub sub2">GenixSim</a>
+    <a href="robotics-manufacturing.html" class="sub">Robotics &amp; Manufacturing</a>
+    <a href="#company">The Team</a>
     <a href="careers.html">Careers</a>
     <a href="https://form.typeform.com/to/G3sSMNJ0" target="_blank" rel="noopener" class="btn">Talk to us</a>
   </div>
@@ -71,27 +85,20 @@
 
 <!-- ================= HERO ================= -->
 <section class="hero">
-  <video class="hero-video" autoplay loop muted playsinline poster="resources/og-image.png">
-    <source src="resources/depth_inferred.mp4" type="video/mp4">
+  <video class="hero-video" autoplay preload="metadata" loop muted playsinline poster="resources/physical/hero-montage.jpg">
+    <source src="resources/physical/hero-montage.mp4" type="video/mp4">
   </video>
   <div class="hero-veil" aria-hidden="true"></div>
   <div class="wrap hero-in">
     <div class="hud" data-reveal>
       <span class="hud-c tl"></span><span class="hud-c tr"></span><span class="hud-c bl"></span><span class="hud-c br"></span>
-      <p class="eyebrow"><span class="dot"></span>LIMITLESS VIRTUAL WORLDS &nbsp;/&nbsp; PHYSICAL AI</p>
-      <h1 class="hero-h1">Rebuild reality<br>from a single drive.</h1>
-      <p class="hero-sub">Netropy reconstructs recorded driving into living 3D worlds you can re-run, edit, and stress-test — closing the loop on autonomous driving validation without another mile of real-world risk.</p>
+      <p class="eyebrow"><span class="dot"></span>REAL-WORLD DATA &nbsp;/&nbsp; SIMULATION</p>
+      <h1 class="hero-h1">Understand and simulate the physical world.</h1>
+      <p class="hero-sub">We recover geometry, motion and physical properties from real-world data and turn them into simulation, for driving, robots and manufacturing.</p>
       <div class="hero-actions">
         <a href="https://form.typeform.com/to/G3sSMNJ0" target="_blank" rel="noopener" class="btn btn-lg">Put your data to work <i data-i="arrow"></i></a>
       </div>
     </div>
-  </div>
-  <div class="telemetry wrap" data-reveal>
-    <span><b>SOURCE</b> dashcam · multi-cam</span>
-    <span><b>RECON</b> 3D gaussian + mesh</span>
-    <span><b>OBJECTS</b> tracked&nbsp;27</span>
-    <span><b>EGO-POSE</b> locked</span>
-    <span class="live"><span class="dot"></span>RECONSTRUCTING</span>
   </div>
 </section>
 
@@ -124,187 +131,109 @@
 <section class="thesis">
   <div class="wrap thesis-in">
     <p class="mono-label" data-reveal>The premise</p>
-    <h2 class="thesis-h2" data-reveal>Your fleet has already seen the edge cases.
-      <span class="dim">They are sitting, frozen, in recorded video. We bring that data back to life as a world you can drive again — and again, differently.</span></h2>
+    <h2 class="thesis-h2" data-reveal>Looking real is not the same as being physically accurate.
+      <span class="dim">We reconstruct what was recorded and match the simulation to it.</span></h2>
   </div>
 </section>
 
 <!-- ================= SYSTEM MAP ================= -->
-<section id="system" class="sysmap-sec">
+<span id="system"></span>
+<section id="technology" class="sysmap-sec">
   <div class="wrap">
     <div class="sec-head" data-reveal>
-      <p class="mono-label">From 2D to 3D</p>
-      <h2 class="sec-title">Two routes from a real drive to a virtual one.</h2>
-      <p class="sec-lead">Start with footage you already have. Pull the scenario out of it, then rebuild the world or regenerate the drive — whichever reaches validation faster.</p>
+      <p class="mono-label">Core technology</p>
+      <h2 class="sec-title">Three capabilities, from real data to simulation.</h2>
     </div>
-    <div class="sysmap" data-reveal>
-      <div class="sm-input">
-        <span class="hud-c tl"></span><span class="hud-c tr"></span><span class="hud-c bl"></span><span class="hud-c br"></span>
-        <p class="mono-label">Input</p>
-        <h3>Any drive</h3>
-        <p class="sm-src">dashcam · multi-cam · fleet log</p>
-        <span class="sm-live"><span class="dot"></span>SIGNAL IN</span>
-      </div>
-      <div class="sm-routes">
-        <a class="sm-route" href="#genixscenario">
-          <span class="sm-role">Extract</span>
-          <span class="sm-chain">
-            <span class="sm-chip prod">GenixScenario</span>
-            <span class="sm-arr">→</span>
-            <span class="sm-chip out">OpenSCENARIO / OpenDRIVE</span>
-          </span>
-        </a>
-        <a class="sm-route" href="#genixrecon">
-          <span class="sm-role">Reconstruct → Simulate</span>
-          <span class="sm-chain">
-            <span class="sm-chip prod">GenixRecon</span>
-            <span class="sm-arr">→</span>
-            <span class="sm-chip prod">GenixSim</span>
-            <span class="sm-arr">→</span>
-            <span class="sm-chip out">Closed-loop validation</span>
-          </span>
-        </a>
-        <a class="sm-route" href="#genixretake">
-          <span class="sm-role">Generate</span>
-          <span class="sm-chain">
-            <span class="sm-chip prod">GenixRetake</span>
-            <span class="sm-arr">→</span>
-            <span class="sm-chip out">Generated drive</span>
-          </span>
-        </a>
-      </div>
+    <div class="tech-grid cap-grid">
+        <article id="cap-understand" class="tcard capcard" data-reveal>
+          <div class="cap-media">
+            <img src="resources/physical/genixscenario-recon.jpg" alt="Dashcam frame and the lanes and trajectories reconstructed from it" loading="lazy">
+          </div>
+          <span class="tno">01</span>
+          <h3>Understand from video</h3>
+          <p>Roads, trajectories and physical properties, recovered from ordinary video.</p>
+          <p class="cap-applied"><span>Applied in</span> <a href="genixscenario.html">Automotive: scenarios from video</a> · <a href="robotics-manufacturing.html#video-to-physics">Robotics: video to physics</a></p>
+        </article>
+        <article id="cap-model" class="tcard capcard" data-reveal>
+          <div class="cap-media">
+            <img src="resources/physical/assets-colliders.jpg" alt="Vehicle asset with collision shapes" loading="lazy">
+          </div>
+          <span class="tno">02</span>
+          <h3>Build physical models</h3>
+          <p>Assets and solvers with the physical properties your simulation needs.</p>
+          <p class="cap-applied"><span>Applied in</span> <a href="robotics-manufacturing.html#assets">Robotics: simulation-ready assets</a> · <a href="robotics-manufacturing.html#manufacturing">Manufacturing: process simulation</a></p>
+        </article>
+        <article id="cap-generate" class="tcard capcard" data-reveal>
+          <div class="cap-media">
+            <video preload="none" data-lazy loop muted playsinline poster="resources/physical/cap-generate.jpg" data-tags="0:NEURAL RENDERING;3.05:VIDEO GENERATION;6.55:SENSOR SIMULATION"><source src="resources/physical/cap-generate.mp4" type="video/mp4"></video>
+            <span class="screen-tag">NEURAL RENDERING</span>
+          </div>
+          <span class="tno">03</span>
+          <h3>Generate sensor data</h3>
+          <p>Cameras, LiDAR and other sensors, simulated on a physical understanding of the scene.</p>
+          <p class="cap-applied"><span>Applied in</span> <a href="genixsim.html">Automotive: driving data generation</a> · <a href="robotics-manufacturing.html#lidar">Robotics: sensor simulation</a></p>
+        </article>
     </div>
   </div>
 </section>
 
-<!-- ================= GENIXSCENARIO (was GenixCore) ================= -->
-<section id="genixscenario" class="feature">
-  <div class="wrap feature-in">
-    <div class="feature-copy" data-reveal>
-      <p class="mono-label role">Extract · Scenario</p>
-      <h2 class="feature-title">GenixScenario</h2>
-      <p class="feature-renamed">Formerly GenixCore</p>
-      <p class="feature-tagline">Mine edge-case scenarios out of any driving video.</p>
-      <p class="feature-body">GenixScenario reads ordinary footage in three dimensions — reconstructing the environment, recovering ego-motion, and tracking every actor — then hands you a clean, taggable scenario ready for your validation tool-chain.</p>
-      <ul class="caps">
-        <li>3D environment reconstruction from camera-only input</li>
-        <li>Dynamic object detection, classification &amp; tracking</li>
-        <li>Searchable scenario metadata &amp; tagging</li>
-        <li>Export to ASAM OpenSCENARIO &amp; OpenDRIVE for any simulator</li>
-      </ul>
-      <div class="stat">
-        <div><span class="stat-num">a full day</span><span class="stat-lab">hand-authoring one scenario</span></div>
-        <i data-i="arrow"></i>
-        <div><span class="stat-num accent">20 min</span><span class="stat-lab">data-driven, from real footage</span></div>
-      </div>
-      <a href="genixcore.html" class="btn btn-ghost">Explore GenixScenario <i data-i="arrow"></i></a>
-    </div>
-    <div class="feature-media" data-reveal>
-      <div class="screen">
-        <span class="hud-c tl"></span><span class="hud-c tr"></span><span class="hud-c bl"></span><span class="hud-c br"></span>
-        <video id="core-vid" autoplay loop muted playsinline>
-          <source src="resources/ramp_entrance_reconstructed.mp4" type="video/mp4">
-        </video>
-        <span class="screen-tag">3D SCENE · RECONSTRUCTED</span>
-      </div>
-      <div class="thumbs" id="core-thumbs">
-        <button class="thumb active" data-src="resources/ramp_entrance_reconstructed.mp4">Ramp entrance</button>
-        <button class="thumb" data-src="resources/intersection_reconstructed.mp4">Intersection</button>
-        <button class="thumb" data-src="resources/night_reconstructed.mp4">Night</button>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= GENIXRECON ================= -->
-<section id="genixrecon" class="feature alt">
-  <div class="wrap feature-in">
-    <div class="feature-media" data-reveal>
-      <div class="screen">
-        <span class="hud-c tl"></span><span class="hud-c tr"></span><span class="hud-c bl"></span><span class="hud-c br"></span>
-        <video autoplay loop muted playsinline>
-          <source src="resources/digital_twin.mp4" type="video/mp4">
-        </video>
-        <span class="screen-tag">DYNAMIC 3D · GAUSSIAN SPLAT</span>
-      </div>
-    </div>
-    <div class="feature-copy" data-reveal>
-      <p class="mono-label role">Reconstruct</p>
-      <h2 class="feature-title">GenixRecon</h2>
-      <p class="feature-tagline">Turn a logged drive into a living 3D world.</p>
-      <p class="feature-body">GenixRecon rebuilds recorded driving logs as a dynamic 3D Gaussian-splat world — geometry, appearance, and every moving actor, faithfully recovered over time. The result drops straight into GenixSim, ready to re-render from any viewpoint.</p>
-      <ul class="caps">
-        <li>Dynamic 3D Gaussian splatting from raw driving logs</li>
-        <li>Full scene and per-actor motion recovered over time</li>
-        <li>Free-viewpoint, photoreal neural rendering</li>
-        <li>Sim-ready output that hands off directly to GenixSim</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- ================= GENIXSIM ================= -->
-<section id="genixsim" class="feature">
-  <div class="wrap feature-in">
-    <div class="feature-copy" data-reveal>
-      <p class="mono-label role">Simulate</p>
-      <h2 class="feature-title">GenixSim</h2>
-      <p class="feature-tagline">Edit the world. Close the loop.</p>
-      <p class="feature-body">GenixSim turns a reconstructed world into an interactive testbed. Reshape the scene by hand, by config, or by asking an agent — then drive your full stack inside it, closed-loop, on high-fidelity generated sensor data. A simulator built for autonomous driving, not adapted to it.</p>
-      <ul class="caps">
-        <li>Edit scenarios three ways — manual, config, or LLM agent</li>
-        <li>Closed-loop test, training &amp; validation for E2E / VLA stacks</li>
-        <li>High-fidelity generated camera &amp; sensor streams</li>
-        <li>Focused on the road, where general robotics sims stop short</li>
-      </ul>
-    </div>
-    <div class="feature-media" data-reveal>
-      <div class="screen screen-ui">
-        <span class="hud-c tl"></span><span class="hud-c tr"></span><span class="hud-c bl"></span><span class="hud-c br"></span>
-        <video autoplay loop muted playsinline poster="resources/genixsim.png">
-          <source src="resources/genixsim.mp4" type="video/mp4">
-        </video>
-        <span class="screen-tag">GENIXSIM · SCENARIO EDITOR</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= GENIXRETAKE ================= -->
-<section id="genixretake" class="feature alt">
-  <div class="wrap feature-in">
-    <div class="feature-media" data-reveal>
-      <div class="screen screen-ui">
-        <span class="hud-c tl"></span><span class="hud-c tr"></span><span class="hud-c bl"></span><span class="hud-c br"></span>
-        <video autoplay loop muted playsinline poster="resources/genixRetake.png">
-          <source src="resources/genixRetake.mp4" type="video/mp4">
-        </video>
-        <span class="screen-tag">GENIXRETAKE · TRAJECTORY → VIDEO</span>
-      </div>
-    </div>
-    <div class="feature-copy" data-reveal>
-      <p class="mono-label role">Generate</p>
-      <h2 class="feature-title">GenixRetake</h2>
-      <p class="feature-tagline">Re-drive the scene. Skip the rebuild.</p>
-      <p class="feature-body">GenixRetake edits the drive itself. Move the ego vehicle or any surrounding actor onto a new path, and a video model renders the alternate take directly from the original dashcam — no full reconstruction, no hand-labeled scene. The fastest route from “what if” to footage.</p>
-      <ul class="caps">
-        <li>Re-route ego and surrounding objects on a dashcam clip</li>
-        <li>Direct video generation — no reconstruction step</li>
-        <li>Works without full scene annotation</li>
-        <li>New corner cases delivered as ready-to-use video</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- ================= USE CASES ================= -->
-<section class="uses">
+<!-- ================= SOLUTIONS ================= -->
+<section id="solutions" class="sec-intro">
   <div class="wrap">
-    <p class="mono-label" data-reveal>Where it runs</p>
-    <div class="use-row">
-      <div class="use" data-reveal><h3>ADAS / L2 validation</h3><p>Convert fleet driving into scenario libraries your existing simulators can consume today.</p></div>
-      <div class="use" data-reveal><h3>E2E &amp; L2+ autonomy</h3><p>Reconstruct and re-simulate to validate end-to-end and VLA driving models against reality.</p></div>
-      <div class="use" data-reveal><h3>Robotics</h3><p>Generate virtual environments and synthetic data to develop and tune robot policies — including on NVIDIA Isaac Sim.</p></div>
+    <div class="sec-head" data-reveal>
+      <p class="mono-label">Solutions</p>
+      <h2 class="sec-title">Applied in two sectors.</h2>
+    </div>
+  </div>
+</section>
+
+<!-- ================= AUTOMOTIVE ================= -->
+<section id="automotive" class="feature">
+  <div class="wrap feature-in">
+    <div class="feature-copy" data-reveal>
+      <h2 class="feature-title">Automotive</h2>
+      <p class="feature-tagline">Turn recorded drives into test scenarios and new driving data.</p>
+      <ul class="caps">
+        <li>Test scenarios from dashcam video</li>
+        <li>Closed-loop tests in reconstructed scenes</li>
+        <li>New driving video from edited trajectories</li>
+      </ul>
+      <a href="automotive.html" class="btn btn-ghost">Explore Automotive <i data-i="arrow"></i></a>
+    </div>
+    <div class="feature-media" data-reveal>
+      <div class="screen">
+        <span class="hud-c tl"></span><span class="hud-c tr"></span><span class="hud-c bl"></span><span class="hud-c br"></span>
+        <video preload="none" data-lazy class="ar-16x9" loop muted playsinline poster="resources/physical/home-automotive.jpg" data-tags="0:DASHCAM VIDEO;2.85:SCENARIO IN SIMULATION;6.15:NEURAL RENDERING">
+          <source src="resources/physical/home-automotive.mp4" type="video/mp4">
+        </video>
+        <span class="screen-tag">DASHCAM VIDEO</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ROBOTICS & MANUFACTURING ================= -->
+<section id="robotics" class="feature alt">
+  <div class="wrap feature-in">
+    <div class="feature-media" data-reveal>
+      <div class="screen">
+        <span class="hud-c tl"></span><span class="hud-c tr"></span><span class="hud-c bl"></span><span class="hud-c br"></span>
+        <video preload="none" data-lazy class="ar-16x9" loop muted playsinline poster="resources/physical/home-robotics.jpg" data-tags="0:VIDEO TO PHYSICS · BEFORE FITTING;2.25:VIDEO TO PHYSICS · AFTER FITTING;4.75:PROCESS SOLVER;9.25:SENSOR SIMULATION">
+          <source src="resources/physical/home-robotics.mp4" type="video/mp4">
+        </video>
+        <span class="screen-tag">VIDEO TO PHYSICS · BEFORE FITTING</span>
+      </div>
+    </div>
+    <div class="feature-copy" data-reveal>
+      <h2 class="feature-title">Robotics &amp; Manufacturing</h2>
+      <p class="feature-tagline">Model the physical behavior your robot or process depends on.</p>
+      <ul class="caps">
+        <li>Physical properties fitted from video</li>
+        <li>Assets made ready for your simulator</li>
+        <li>Sensor simulation grounded in physics</li>
+        <li>Solvers for processes that are hard to observe</li>
+      </ul>
+      <a href="robotics-manufacturing.html" class="btn btn-ghost">Explore Robotics &amp; Manufacturing <i data-i="arrow"></i></a>
     </div>
   </div>
 </section>
@@ -315,8 +244,8 @@
     <div class="company-copy" data-reveal>
       <p class="mono-label">The team</p>
       <h2 class="sec-title">Engineers who have put autonomy on the road.</h2>
-      <p class="sec-lead">Netropy is a team of engineers and researchers with years of experience in AI and autonomous driving — building perception and simulation that reached production with global OEMs. We have lived the validation problem from the inside, and we built Netropy to solve it properly.</p>
-      <p class="company-note">A research-driven team out of Seoul National University, KAIST, and EPFL — backed by SpringCamp, selected for TIPS, and an NVIDIA Inception partner.</p>
+      <p class="sec-lead">Engineers and researchers who built perception and simulation that reached production with global OEMs.</p>
+      <p class="company-note">Out of Seoul National University, KAIST and EPFL. Backed by SpringCamp, selected for TIPS, NVIDIA Inception partner.</p>
       <a href="careers.html" class="btn">We're hiring <i data-i="arrow"></i></a>
     </div>
   </div>
@@ -327,8 +256,8 @@
   <div class="wrap cta-in" data-reveal>
     <span class="hud-c tl"></span><span class="hud-c tr"></span><span class="hud-c bl"></span><span class="hud-c br"></span>
     <p class="mono-label sig">Start the loop</p>
-    <h2 class="cta-h2">Bring us a drive.<br>Leave with a world.</h2>
-    <p class="cta-sub">Tell us what you need to validate. We will show you the same scenario, reconstructed and re-simulated from your own data.</p>
+    <h2 class="cta-h2">Bring us one sample.<br>Leave with a simulation.</h2>
+    <p class="cta-sub">A drive, a 3D asset or a short video of an object is enough to start.</p>
     <a href="https://form.typeform.com/to/G3sSMNJ0" target="_blank" rel="noopener" class="btn btn-lg">Talk to us <i data-i="arrow"></i></a>
   </div>
 </section>
@@ -340,15 +269,15 @@
   <div class="wrap foot-in">
     <div class="foot-brand">
       <img src="resources/logo/netropy-logo.svg" alt="Netropy" class="brand-logo">
-      <p>Limitless virtual worlds for physical AI.</p>
+      <p>Understanding and simulating the physical world.</p>
     </div>
     <div class="foot-col">
-      <p class="mono-label">Product</p>
-      <a href="#genixscenario">GenixScenario</a><a href="#genixrecon">GenixRecon</a><a href="#genixsim">GenixSim</a><a href="#genixretake">GenixRetake</a>
+      <p class="mono-label">Solutions</p>
+      <a href="automotive.html">Automotive</a><a href="robotics-manufacturing.html">Robotics &amp; Manufacturing</a>
     </div>
     <div class="foot-col">
       <p class="mono-label">Company</p>
-      <a href="#company">About</a><a href="careers.html">Careers</a><a href="https://form.typeform.com/to/G3sSMNJ0" target="_blank" rel="noopener">Contact</a>
+      <a href="index.html#technology">Technology</a><a href="index.html#company">About</a><a href="careers.html">Careers</a><a href="https://form.typeform.com/to/G3sSMNJ0" target="_blank" rel="noopener">Contact</a>
     </div>
     <div class="foot-col">
       <p class="mono-label">Reach us</p>

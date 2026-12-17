@@ -288,3 +288,91 @@ main,.hdr,.foot{position:relative;z-index:2}
 .dtag{position:absolute;left:12px;bottom:11px;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--on-dark);background:rgba(6,9,14,.72);padding:4px 9px;border-radius:4px;border:1px solid var(--on-dark-line)}
 @media(max-width:860px){.vgrid,.pipe{grid-template-columns:1fr}.bgrid{grid-template-columns:1fr}.dcard{flex-basis:calc((100% - 16px)/2)}.job{flex-wrap:wrap}}
 @media(max-width:560px){.dcard{flex-basis:100%}}
+
+/* ===== 2026-12 content update ===== */
+/* media fills its frame edge to edge; ratio is the media's own */
+.screen .ar-16x9,.screen .ar-3x2,.screen .ar-10x3,.screen .ar-48x25{width:100%;height:auto;display:block;object-fit:cover}
+.screen .ar-16x9{aspect-ratio:16/9}
+.screen .ar-48x25{aspect-ratio:48/25}
+.screen .ar-3x2{aspect-ratio:3/2}
+.screen .ar-10x3{aspect-ratio:10/3}
+/* muted notes under feature copy and media */
+.feature-note{margin:-14px 0 28px;font-size:.97rem;color:var(--mute);max-width:520px}
+.media-note{margin-top:14px;font-size:.93rem;color:var(--mute);max-width:560px}
+.media-note a{color:var(--signal)}
+.media-note a:hover{color:var(--signal-bright)}
+/* section intro that leads straight into feature rows */
+.sec-intro{padding:104px 0 0;border-top:1px solid var(--line)}
+.sec-intro .sec-head{margin-bottom:0}
+.sec-intro + .feature{border-top:0;padding-top:64px}
+/* 2x2 media grid and four-up result cards */
+.pgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.pgrid + .media-note{margin-top:20px}
+.tech-grid.four{grid-template-columns:repeat(4,1fr);margin-top:34px}
+.tech-grid.four .tcard{padding:28px 24px}
+.tech-grid.four .tcard h3{font-size:1.6rem;white-space:nowrap}
+@media(max-width:980px){.tech-grid.four{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.pgrid{grid-template-columns:1fr}.tech-grid.four{grid-template-columns:1fr}.tech-grid.four .tcard h3{white-space:normal}}
+/* feature rows without a tagline */
+.feature-title.sm{font-size:clamp(2rem,3.8vw,3rem);line-height:1.05}
+.feature-title + .feature-body{margin-top:18px}
+/* pipe frames get the same frame treatment as feature screens; demo cards use the clips' own 16:9 */
+.pipe .screen{position:relative;overflow:hidden;border:1px solid var(--line-2);border-radius:var(--r);background:#000}
+.dcard video{aspect-ratio:16/9}
+/* sub hero with a longer headline */
+.hero.sub.wide .hud{max-width:900px}
+/* keep single-column card grids from outgrowing narrow screens */
+@media(max-width:980px){.tech-grid{grid-template-columns:minmax(0,1fr)}.tech-grid.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.tech-grid.four{grid-template-columns:minmax(0,1fr)}}
+/* tag placed at the top where the clip carries its own bottom labels */
+.screen-tag.top{bottom:auto;top:13px}
+/* feature row with a wide clip: copy first, media across the full width below */
+/* the contact box lost its padding on phones, where .wrap overrides it */
+@media(max-width:560px){.cta-in{padding:52px 22px;margin:0 18px}}
+/* the tag would cover most of the wide clip on phones */
+
+/* ===== 2026-12 overview-first home, solutions dropdown, lazy media ===== */
+/* Solutions dropdown: opens on hover and keyboard focus, no script */
+.nav-item{position:relative;display:flex;align-items:center}
+.nav-menu{position:absolute;top:100%;left:-18px;min-width:250px;padding:8px;margin-top:10px;display:flex;flex-direction:column;gap:2px;
+  background:var(--void2);border:1px solid var(--line-2);border-radius:var(--r);box-shadow:0 18px 40px -20px rgba(0,0,0,.6);
+  opacity:0;visibility:hidden;transform:translateY(-4px);transition:opacity .18s,transform .18s,visibility .18s}
+.nav-menu::before{content:"";position:absolute;left:0;right:0;top:-12px;height:12px}
+.nav-item:hover .nav-menu,.nav-item:focus-within .nav-menu{opacity:1;visibility:visible;transform:none}
+.nav-menu a{display:block;padding:10px 12px;border-radius:8px;white-space:nowrap;text-shadow:none;color:var(--ice)}
+.nav-menu a::after{display:none}
+.nav-menu a:hover{background:var(--panel-2);color:var(--signal-bright)}
+/* mobile menu: sector links under Solutions */
+.mobnav a.sub{padding-left:18px;font-size:15px;color:var(--text)}
+.mobnav a.sub2{padding-left:36px;font-size:14px;color:var(--mute)}
+.nav-menu a.sub{padding:7px 12px 7px 26px;font-size:.92em;color:var(--mute)}
+/* capability cards on the home page */
+.cap-grid{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:18px}
+.capcard{padding:0;overflow:hidden;display:flex;flex-direction:column;scroll-margin-top:96px}
+.capcard .cap-media{position:relative;aspect-ratio:16/9;background:#000;border-bottom:1px solid var(--line);overflow:hidden}
+.capcard .cap-media video,.capcard .cap-media img{width:100%;height:100%;display:block;object-fit:cover}
+.capcard .tno{margin:26px 28px 0}
+.capcard h3{margin:12px 28px 10px}
+.capcard p{margin:0 28px}
+.capcard .cap-applied{margin-top:auto;padding:18px 0 26px;font-size:.93rem;color:var(--mute)}
+.capcard .cap-applied span{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--faint);margin-bottom:6px}
+.capcard .cap-applied a{color:var(--signal);display:inline-block;margin-right:4px}
+.capcard .cap-applied a:hover{color:var(--signal-bright)}
+@media(max-width:980px){.cap-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* ===== before/after comparison: two overlaid clips and a draggable divider ===== */
+.screen.cmp{--pos:50%;user-select:none;-webkit-user-select:none}
+.cmp .cmp-top{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+.cmp .cmp-top video{width:100%;height:100%;object-fit:cover;display:block}
+.cmp .cmp-handle{position:absolute;top:0;bottom:0;left:var(--pos);width:2px;margin-left:-1px;background:var(--signal);pointer-events:none;z-index:3}
+.cmp .cmp-handle i{position:absolute;top:50%;left:50%;width:38px;height:38px;margin:-19px 0 0 -19px;border-radius:50%;background:var(--signal);box-shadow:0 4px 18px rgba(0,0,0,.45)}
+.cmp .cmp-handle i::before,.cmp .cmp-handle i::after{content:"";position:absolute;top:50%;width:7px;height:7px;border:solid #fff;border-width:2px 2px 0 0}
+.cmp .cmp-handle i::before{left:9px;transform:translateY(-50%) rotate(-135deg)}
+.cmp .cmp-handle i::after{right:9px;transform:translateY(-50%) rotate(45deg)}
+.cmp .cmp-label{position:absolute;bottom:13px;z-index:2;font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--on-dark);background:rgba(6,9,14,.72);padding:5px 10px;border:1px solid var(--on-dark-line);border-radius:4px;pointer-events:none}
+.cmp .cmp-label.before{left:14px}
+.cmp .cmp-label.after{right:14px}
+.cmp .screen-tag.top{z-index:2}
+.cmp .cmp-range{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;z-index:4;touch-action:pan-y;-webkit-appearance:none;appearance:none}
+.cmp:focus-within .cmp-handle i{outline:2px solid #fff;outline-offset:2px}
+@media(max-width:560px){.cmp .cmp-label{font-size:9px;padding:4px 7px;bottom:10px}.cmp .cmp-label.before{left:10px}.cmp .cmp-label.after{right:10px}}

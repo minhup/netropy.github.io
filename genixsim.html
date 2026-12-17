@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GenixSim — Generate the Drives You Never Recorded | Netropy AI</title>
+    <meta name="theme-color" content="#06080C">
+    <link rel="icon" type="image/svg+xml" href="resources/logo/favicon.svg?v=4">
+    <link rel="icon" type="image/png" sizes="32x32" href="resources/logo/favicon.png?v=4">
+    <link rel="apple-touch-icon" href="resources/logo/favicon.png?v=4">
+    <meta name="description" content="GenixSim rebuilds recorded drives as editable 3D scenes, runs closed-loop tests on generated sensor data, and re-takes a drive with edited trajectories.">
+    <meta name="author" content="Netropy AI">
+    <link rel="canonical" href="https://netropy.ai/genixsim.html">
+    <meta property="og:title" content="GenixSim — Generate the Drives You Never Recorded | Netropy AI">
+    <meta property="og:description" content="Rebuild a recorded drive in 3D, change it, and get the sensor data for the new situation.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://netropy.ai/genixsim.html">
+    <meta property="og:image" content="https://netropy.ai/resources/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="GenixSim — Generate the Drives You Never Recorded | Netropy AI">
+    <meta name="twitter:description" content="Rebuild a recorded drive in 3D, change it, and get the sensor data for the new situation.">
+    <meta name="twitter:image" content="https://netropy.ai/resources/og-image.png">
+
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"WebPage","name":"GenixSim — Netropy AI","url":"https://netropy.ai/genixsim.html",
+     "description":"Neural reconstruction, closed-loop simulation and trajectory-conditioned video generation for driving.","publisher":{"@type":"Organization","name":"Netropy AI"}}
+    </script>
+
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-BSKWS4GTQJ"></script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-BSKWS4GTQJ');</script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="netropy.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<div class="gridfield" aria-hidden="true"></div>
+
+<!-- ================= HEADER ================= -->
+<header id="hdr" class="hdr">
+  <div class="wrap hdr-in">
+    <a href="index.html" class="brand" aria-label="Netropy home">
+      <img src="resources/logo/netropy-logo.svg" alt="Netropy" class="brand-logo logo-on-dark">
+      <img src="resources/logo/netropy-logo-light.svg" alt="Netropy" class="brand-logo logo-on-light">
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="index.html#technology">Technology</a>
+      <div class="nav-item">
+        <a href="index.html#solutions" class="nav-parent" aria-haspopup="true">Solutions</a>
+        <div class="nav-menu">
+          <a href="automotive.html">Automotive</a>
+          <a href="genixscenario.html" class="sub">GenixScenario</a>
+          <a href="genixsim.html" class="sub">GenixSim</a>
+          <a href="robotics-manufacturing.html">Robotics &amp; Manufacturing</a>
+        </div>
+      </div>
+      <a href="index.html#company">The Team</a>
+      <a href="careers.html">Careers</a>
+    </nav>
+    <div class="hdr-cta">
+      <a href="https://form.typeform.com/to/G3sSMNJ0" target="_blank" rel="noopener" class="btn btn-sm">Talk to us</a>
+      <button id="burger" class="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </div>
+  <div id="mobnav" class="mobnav" hidden>
+    <a href="index.html#technology">Technology</a>
+    <a href="index.html#solutions">Solutions</a>
+    <a href="automotive.html" class="sub">Automotive</a>
+    <a href="genixscenario.html" class="sub sub2">GenixScenario</a>
+    <a href="genixsim.html" class="sub sub2">GenixSim</a>
+    <a href="robotics-manufacturing.html" class="sub">Robotics &amp; Manufacturing</a>
+    <a href="index.html#company">The Team</a>
+    <a href="careers.html">Careers</a>
+    <a href="https://form.typeform.com/to/G3sSMNJ0" target="_blank" rel="noopener" class="btn">Talk to us</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero sub">
+  <video class="hero-video" autoplay preload="metadata" loop muted playsinline poster="resources/posters/digital_twin.jpg">
+    <source src="resources/digital_twin.mp4" type="video/mp4">
+  </video>
+  <div class="hero-veil" aria-hidden="true"></div>
+  <div class="wrap hero-in">
+    <div class="hud" data-reveal>
+      <span class="hud-c tl"></span><span class="hud-c tr"></span><span class="hud-c bl"></span><span class="hud-c br"></span>
+      <p class="eyebrow"><span class="dot"></span>AUTOMOTIVE &nbsp;/&nbsp; GENIXSIM</p>
+      <h1 class="hero-h1">Generate the drives<br>you never recorded.</h1>
+      <p class="hero-sub">Rebuild a recorded drive in 3D, change it, and get the sensor data for the new situation.</p>
+      <div class="hero-actions"><a href="https://form.typeform.com/to/G3sSMNJ0" target="_blank" rel="noopener" class="btn btn-lg">Talk to us <i data-i="arrow"></i></a></div>
+    </div>
+  </div>
+</section>
+
+<!-- RECONSTRUCTION -->
+<section id="reconstruction" class="feature alt">
+  <div class="wrap feature-in">
+    <div class="feature-media" data-reveal>
+      <div class="screen">
+        <span class="hud-c tl"></span><span class="hud-c tr"></span><span class="hud-c bl"></span><span class="hud-c br"></span>
+        <video preload="none" data-lazy loop muted playsinline poster="resources/posters/digital_twin.jpg">
+          <source src="resources/digital_twin.mp4" type="video/mp4">
+        </video>
+        <span class="screen-tag">DYNAMIC 3D · GAUSSIAN SPLAT</span>
+      </div>
+    </div>
+    <div class="feature-copy" data-reveal>
+      <p class="mono-label role">Reconstruct</p>
+      <h2 class="feature-title">Reconstruction</h2>
+      <p class="feature-tagline">Turn a logged drive into a living 3D world.</p>
+      <p class="feature-body">A recorded drive is rebuilt as a dynamic 3D scene: geometry, appearance and every moving actor.</p>
+      <ul class="caps">
+        <li>Free-viewpoint neural rendering</li>
+        <li>Per-actor motion recovered over time</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- SIMULATION -->
+<section id="simulation" class="feature">
+  <div class="wrap feature-in">
+    <div class="feature-copy" data-reveal>
+      <p class="mono-label role">Simulate</p>
+      <h2 class="feature-title">Closed-loop simulation</h2>
+      <p class="feature-tagline">Edit the world. Close the loop.</p>
+      <p class="feature-body">The reconstructed scene becomes a testbed. Edit it by hand, by config or with an agent, then drive your stack inside it, closed-loop.</p>
+      <ul class="caps">
+        <li>Closed-loop testing and training for end-to-end stacks</li>
+        <li>Generated camera and sensor streams</li>
+      </ul>
+    </div>
+    <div class="feature-media" data-reveal>
+      <div class="screen screen-ui">
+        <span class="hud-c tl"></span><span class="hud-c tr"></span><span class="hud-c bl"></span><span class="hud-c br"></span>
+        <video preload="none" data-lazy loop muted playsinline poster="resources/genixsim.png">
+          <source src="resources/genixsim.mp4" type="video/mp4">
+        </video>
+        <span class="screen-tag">GENIXSIM · SCENARIO EDITOR</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RETAKE -->
+<section id="retake" class="feature alt">
+  <div class="wrap feature-in">
+    <div class="feature-media" data-reveal>
+      <div class="screen cmp" style="--pos:50%">
+        <span class="hud-c tl"></span><span class="hud-c tr"></span><span class="hud-c bl"></span><span class="hud-c br"></span>
+        <video preload="none" data-lazy class="ar-48x25" loop muted playsinline id="retake-new" poster="resources/physical/retake-retake.jpg">
+          <source src="resources/physical/retake-retake.mp4" type="video/mp4">
+        </video>
+        <div class="cmp-top" aria-hidden="true">
+          <video preload="none" data-lazy class="ar-48x25" loop muted playsinline data-sync="#retake-new" poster="resources/physical/retake-original.jpg">
+            <source src="resources/physical/retake-original.mp4" type="video/mp4">
+          </video>
+        </div>
+        <span class="cmp-label before">Original</span>
+        <span class="cmp-label after">Retake</span>
+        <span class="cmp-handle" aria-hidden="true"><i></i></span>
+        <input class="cmp-range" type="range" min="0" max="100" value="50" step="0.1" aria-label="Drag to compare the original drive and the retake">
+      </div>
+    </div>
+    <div class="feature-copy" data-reveal>
+      <p class="mono-label role">Generate</p>
+      <h2 class="feature-title">Retake</h2>
+      <p class="feature-tagline">Re-drive the scene. Skip the rebuild.</p>
+      <p class="feature-body">Move the ego vehicle or any other actor onto a new path, and a video model renders the new take directly from the original footage.</p>
+      <ul class="caps">
+        <li>No reconstruction step</li>
+        <li>No full scene annotation needed</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <div class="wrap cta-in" data-reveal>
+    <span class="hud-c tl"></span><span class="hud-c tr"></span><span class="hud-c bl"></span><span class="hud-c br"></span>
+    <p class="mono-label sig">See it on your data</p>
+    <h2 class="cta-h2">Send us a drive.<br>Get back the ones you missed.</h2>
+    <p class="cta-sub">Share a sample drive and see it rebuilt, edited and re-rendered.</p>
+    <a href="https://forms.gle/Ed7frnrar7NuBesX7" target="_blank" rel="noopener" class="btn btn-lg">See your data in action <i data-i="arrow"></i></a>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <img src="resources/logo/netropy-logo.svg" alt="Netropy" class="brand-logo">
+      <p>Understanding and simulating the physical world.</p>
+    </div>
+    <div class="foot-col">
+      <p class="mono-label">Solutions</p>
+      <a href="automotive.html">Automotive</a><a href="robotics-manufacturing.html">Robotics &amp; Manufacturing</a>
+    </div>
+    <div class="foot-col">
+      <p class="mono-label">Company</p>
+      <a href="index.html#technology">Technology</a><a href="index.html#company">About</a><a href="careers.html">Careers</a><a href="https://form.typeform.com/to/G3sSMNJ0" target="_blank" rel="noopener">Contact</a>
+    </div>
+    <div class="foot-col">
+      <p class="mono-label">Reach us</p>
+      <a href="mailto:hello@netropy.ai">hello@netropy.ai</a>
+      <a href="https://map.naver.com/p/search/서울 강남구 선릉로 551" target="_blank" rel="noopener">551 Seolleung-ro, Gangnam-gu, Seoul</a>
+      <div class="socials">
+        <a href="https://www.linkedin.com/company/netropyai" target="_blank" rel="noopener" aria-label="LinkedIn"><i data-i="linkedin"></i></a>
+        <a href="https://www.youtube.com/@netropyai" target="_blank" rel="noopener" aria-label="YouTube"><i data-i="youtube"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="wrap foot-base">
+    <span>© <span id="yr"></span> Netropy Inc. All rights reserved.</span>
+  </div>
+</footer>
+
+<script src="netropy.js"></script>
+</body>
+</html>

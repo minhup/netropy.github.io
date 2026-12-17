@@ -45,6 +45,62 @@
     thumbs.querySelectorAll('.thumb').forEach(b => b.classList.remove('active'));
     btn.classList.add('active');
     cv.querySelector('source').src = btn.dataset.src;
+    if (btn.dataset.poster) cv.poster = btn.dataset.poster;
     cv.load(); cv.play().catch(() => {});
   }));
 })();
+
+/* image thumbnails (robotics-manufacturing.html assets switcher); separate from the video one above */
+(() => {
+  const img = document.getElementById('assets-img'), thumbs = document.getElementById('assets-thumbs');
+  if (img && thumbs) thumbs.querySelectorAll('.thumb').forEach(btn => btn.addEventListener('click', () => {
+    thumbs.querySelectorAll('.thumb').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    img.src = btn.dataset.src; img.alt = btn.dataset.alt || btn.textContent;
+  }));
+})();
+
+/* lazy video: play clips only when they are near the viewport, pause when they leave */
+(() => {
+  const vids = document.querySelectorAll('video[data-lazy]');
+  if (!vids.length) return;
+  const play = v => { const p = v.play(); if (p && p.catch) p.catch(() => {}); };
+  if (!('IntersectionObserver' in window)) { vids.forEach(play); return; }
+  const lazy = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) play(e.target); else e.target.pause(); });
+  }, { rootMargin: '300px 0px' });
+  vids.forEach(v => lazy.observe(v));
+})();
+
+/* montage clips: the tag names the segment currently on screen */
+document.querySelectorAll('video[data-tags]').forEach(v => {
+  const tag = v.parentElement.querySelector('.screen-tag');
+  if (!tag) return;
+  const marks = v.dataset.tags.split(';').map(s => { const i = s.indexOf(':'); return [parseFloat(s.slice(0, i)), s.slice(i + 1)]; });
+  v.addEventListener('timeupdate', () => {
+    let label = marks[0][1];
+    marks.forEach(m => { if (v.currentTime >= m[0]) label = m[1]; });
+    if (tag.textContent !== label) tag.textContent = label;
+  });
+});
+
+/* before/after pairs: keep the second clip in step with the first so they can be compared */
+document.querySelectorAll('video[data-sync]').forEach(follower => {
+  const lead = document.querySelector(follower.dataset.sync);
+  if (!lead) return;
+  const align = () => {
+    if (follower.readyState < 2 || lead.paused) return;
+    if (Math.abs(follower.currentTime - lead.currentTime) > 0.15) follower.currentTime = lead.currentTime;
+  };
+  lead.addEventListener('timeupdate', align);
+  lead.addEventListener('seeked', align);
+});
+
+/* before/after comparison: the range input moves the divider between the two overlaid clips */
+document.querySelectorAll('.screen.cmp').forEach(box => {
+  const range = box.querySelector('.cmp-range');
+  if (!range) return;
+  const set = () => box.style.setProperty('--pos', range.value + '%');
+  range.addEventListener('input', set);
+  set();
+});
